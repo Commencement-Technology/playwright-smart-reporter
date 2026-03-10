@@ -61,7 +61,7 @@
     "@playwright/test": "^1.49.0",
     "@types/adm-zip": "^0.5.7",
     "typescript": "^5.3.0",
-    "vitest": "^2.1.0"
+    "vitest": "^4.0.18"
   },
   "optionalDependencies": {
     "@anthropic-ai/sdk": "^0.32.0",
